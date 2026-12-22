@@ -71,7 +71,30 @@ It includes secure authentication, automated inventory updates, persistent notif
 - Responsive application interface.
 
 ## Technology Stack
+## Application Screenshots
 
+### Dashboard
+The dashboard provides an overview of business performance, inventory status, and sales activity.
+
+![StockWise Dashboard](screenshots/dashboard.png)
+
+### Inventory Management
+Manage products, monitor available quantities, and identify low-stock products.
+
+![StockWise Inventory](screenshots/inventory.png)
+
+### Sales Management
+Process transactions, review sales history, and access invoices.
+
+![StockWise Sales](screenshots/sales.png)
+
+### Business Analytics overview
+Visualize sales and inventory performance through interactive charts.
+
+![StockWise Analytics](screenshots/analytics.png)
+
+### Business Analytics overview
+![StockWise Analytics](screenshots/analytics1.png)
 ### Frontend
 - React 19
 - Vite
