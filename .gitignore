@@ -23,3 +23,5 @@ Desktop.ini
 
 # Testing
 coverage/
+# Private administrative utilities
+server/resetAdminPassword.js
